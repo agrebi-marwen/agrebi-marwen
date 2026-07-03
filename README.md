@@ -19,12 +19,6 @@ I'm curious about discoverning new things and finding about the magic behind how
 
 ---
 
-### 📊 GitHub Stats
-
-![Marwen's GitHub Stats](https://github-readme-stats.vercel.app/api?username=agrebi-marwen&show_icons=true&theme=dracula)
-
----
-
 ### 📫 Connect with Me
 
 [💼 LinkedIn](https://www.linkedin.com/in/marwen-agrebi-207524417/) | [📧 Email](mailto:marwen.agrebi@insat.ucar.tn)
