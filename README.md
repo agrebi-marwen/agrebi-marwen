@@ -19,15 +19,9 @@ I am passionate about computing, problem-solving, and discovering the magic behi
 ---
 ---
 
-### 📊 My GitHub Insights (Live Updating)
----
 
-### 📊 My GitHub Insights (Live Updating)
 
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=agrebi-marwen&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="Marwen's GitHub Stats" height="180" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=agrebi-marwen&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="180" />
-</p>
+### 📊 My GitHub Insights
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=agrebi-marwen&theme=tokyonight" alt="Marwen's Profile Details" width="100%" />
@@ -35,7 +29,6 @@ I am passionate about computing, problem-solving, and discovering the magic behi
 
 ---
 <p align="center">
-  <!-- Alternative dynamic profile metric: Activity Graph -->
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=agrebi-marwen&theme=tokyonight&bg_color=1a1b26&hide_border=true" alt="Marwen's Activity Graph" width="100%" />
 </p>
 ---
