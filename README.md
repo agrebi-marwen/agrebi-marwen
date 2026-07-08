@@ -17,15 +17,23 @@ I am passionate about computing, problem-solving, and discovering the magic behi
 * 🌱 Strengthening my skills in **Algorithms, Cybersecurity, and Machine Learning**.
 
 ---
+---
 
 ### 📊 My GitHub Insights (Live Updating)
 
 <p align="center">
-  <!-- Ultra-reliable stats mirror -->
-  <img src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api?username=agrebi-marwen&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="Marwen's GitHub Stats" height="180" />
-  <!-- Language breakdown mirror -->
-  <img src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api/top-langs/?username=agrebi-marwen&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="180" />
+  <!-- Official, updated stats card -->
+  <img src="https://github-readme-stats.vercel.app/api?username=agrebi-marwen&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="Marwen's GitHub Stats" height="180" />
+  <!-- Official, updated language breakdown card -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=agrebi-marwen&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="180" />
 </p>
+
+<p align="center">
+  <!-- Highly stable GitHub contribution activity graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=agrebi-marwen&theme=tokyonight&bg_color=1a1b26&hide_border=true" alt="Marwen's Activity Graph" width="100%" />
+</p>
+
+---
 
 <p align="center">
   <!-- Alternative dynamic profile metric: Activity Graph -->
