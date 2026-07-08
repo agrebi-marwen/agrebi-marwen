@@ -34,6 +34,10 @@ I am passionate about computing, problem-solving, and discovering the magic behi
 </p>
 
 ---
+<p align="center">
+  <!-- Alternative dynamic profile metric: Activity Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=marwen-agrebi&theme=tokyonight&bg_color=1a1b26&hide_border=true" alt="Marwen's Activity Graph" width="100%" />
+</p>
 ---
 
 ### 🛠️ My Tech Stack
