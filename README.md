@@ -1,4 +1,4 @@
-# Hi there, I'm Marwen Agrebi! 👋
+# Hi there, I'm Marwen Agrebi! 
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=0070F3&center=true&vCenter=true&width=500&lines=Network+%26+Telecom+Student;INSAT+Engineer;Cybersecurity+%26+ML+Enthusiast" alt="Typing SVG" />
@@ -6,22 +6,21 @@
 
 ---
 
-### 🚀 About Me
+###  About Me
 
 I am a **Network and Telecommunications Engineering Student (RT2)** at **INSAT** (National Institute of Applied Sciences and Technology). 
 
 I am passionate about computing, problem-solving, and discovering the magic behind how things work. My engineering journey is all about building a robust foundation in software, system fundamentals, and next-gen networking.
 
-* 🎓 Currently navigating my **RT2** year at INSAT.
-* 💡 Focused on mastering core programming concepts and system design.
-* 🌱 Strengthening my skills in **Algorithms, Cybersecurity, and Machine Learning**.
+*  Currently navigating my **RT2** year at INSAT.
+*  Focused on mastering core programming concepts and system design.
+*  Strengthening my skills in **Algorithms, Cybersecurity, and Machine Learning**.
 
 ---
----
 
 
 
-### 📊 My GitHub Insights
+### My GitHub Insights
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=agrebi-marwen&theme=tokyonight" alt="Marwen's Profile Details" width="100%" />
@@ -31,11 +30,12 @@ I am passionate about computing, problem-solving, and discovering the magic behi
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=agrebi-marwen&theme=tokyonight&bg_color=1a1b26&hide_border=true" alt="Marwen's Activity Graph" width="100%" />
 </p>
+
 ---
 
-### 🛠️ My Tech Stack
+### My Tech Stack
 
-#### 💻 Programming Languages
+#### Programming Languages
 <p align="left">
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
@@ -43,7 +43,7 @@ I am passionate about computing, problem-solving, and discovering the magic behi
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 </p>
 
-#### 🌐 Web Development & Databases
+#### Web Development & Databases
 <p align="left">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
@@ -52,7 +52,7 @@ I am passionate about computing, problem-solving, and discovering the magic behi
 
 ---
 
-### 📫 Connect with Me
+### Connect with Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/marwen-agrebi-207524417/" target="_blank">
