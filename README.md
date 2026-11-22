@@ -1,7 +1,7 @@
 # Hi there, I'm Marwen Agrebi! 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=0070F3&center=true&vCenter=true&width=500&lines=Network+%26+Telecom+Student;INSAT+Engineer;IT+Infrastructures +%26+AI+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=0070F3&center=true&vCenter=true&width=500&lines=Network+%26+Telecom+Student;INSAT+Engineer;IT+Infrastructures+%26+AI+Enthusiast" alt="Typing SVG" />
 </p>
 
 ---
